@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos - Inscrição</title>
+    <link rel="stylesheet" href="../css/formulario.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>JOGOS</h1>
+
+        <p class="subtitulo">
+            Cadastre-se aqui para não perder nenhuma notícia sobre o mundo dos jogos!
+        </p>
+
+        <h2>CADASTRO DO USUARIO</h2>
+
+        <!-- Formulário de inscrição -->
+        <form id="formulario">
+
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome"
+                placeholder="Digite seu nome completo" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone"
+                placeholder="(00) 00000-0000"
+                maxlength="15" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email"
+                placeholder="Digite seu e-mail" required>
+
+            <label for="cpf">CPF:</label>
+            <input type="text" id="cpf"
+                placeholder="000.000.000-00"
+                maxlength="14" required>
+
+            <label for="jogo">Escolha seu jogo:</label>
+            <select id="jogo" required>
+                <option value="">Selecione uma opção</option>
+                <option value="Teste Jogo 1">Minecraft</option>
+                <option value="Teste Jogo 2">The Legend of Zelda: Botw</option>
+                <option value="Teste Jogo 3">Fortnite</option>
+                <option value="Teste Jogo 4">The Witcher 3</option>
+                <option value="Teste Jogo 5">FIFA 23</option>
+                <option value="Teste Jogo 6">Super Mario Odyssey</option>
+                <option value="Teste Jogo 7">Sonic Unleashed</option>
+            </select>
+
+            <button type="submit">
+                FINALIZAR INSCRIÇÃO
+            </button>
+
+        </form>
+
+        <p id="mensagem"></p>
+
+        <p class="rodape">Desenvolvido por: Safira<br>Trabalho em Grupo - Gaming © 2026</p>
+
+        <!-- Links movidos para dentro do container e organizados -->
+        <div class="nav-links">
+            <a href="(4)tabela.html">&lt;</a>
+            <a href="(1)index.html">Página 1</a>
+            <a href="(2)lista.html">Página 2</a>
+            <a href="(3)jogo.html">Página 3</a>
+            <a href="(4)tabela.html">Página 4</a>
+            <a href="(1)index.html">&gt;</a>
+        </div>
+
+    </div>
+
+    <!-- Script SEMPRE no final do body, depois do HTML -->
+    <script src="../js/formulario.js"></script>
+
+</body>
+</html>
